@@ -1499,5 +1499,217 @@
         "description": "9 giorni con S. Francesco - <a href = \"https://mcivienna.org/#!/blog/2026/09/13/nove_giorni_con_san_francesco\">dettagli</a>."
       }
     ]
+  },
+  {
+    "date": "3 Ottobre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      },
+      {
+        "time": "19:30",
+        "description": "9 giorni con S. Francesco - <a href = \"https://mcivienna.org/#!/blog/2026/09/13/nove_giorni_con_san_francesco\">dettagli</a>."
+      }
+    ]
+  },
+  {
+    "date": "4 Ottobre 2026",
+    "content": [
+      {
+        "time": "11:00",
+        "style": "color: red;",
+        "description": "S. Messa in onore di S. Francesco, con la comunità parrocchiale austriaca; durante la S. Messa si celebra anche la festa del raccolto. La S. Messa si svolgerà in parte in tedesco e in parte in italiano. Se preferite seguire la S. Messa solo in italiano, consigliamo di partecipare alla S. Messa prefestiva di sabato 3 ottobre."
+      }
+    ]
+  },
+  {
+    "date": "10 Ottobre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "11 Ottobre 2026",
+    "content": [
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
+  },
+  {
+    "date": "17 Ottobre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "18 Ottobre 2026",
+    "content": [
+      {
+        "time": "10:00",
+        "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
+  },
+  {
+    "date": "22 Ottobre 2026",
+    "content": [
+      {
+        "time": "19:15",
+        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per il gruppo uomini (fascia di età 40-60 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-10-22/\">testo qui</a>). Entrata da Alser Straße 17."
+      }
+    ]
+  },
+  {
+    "date": "24 Ottobre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "25 Ottobre 2026",
+    "content": [
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      },
+      {
+        "description": "Vi ricordiamo che oggi entra in vigore l'ora solare."
+      }
+    ]
+  },
+  {
+    "date": "28 Ottobre 2026",
+    "content": [
+      {
+        "time": "19:15",
+        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per giovani e giovani adulti (fascia di età 25-40 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-10-28/\">testo qui</a>). Entrata da Alser Straße 17."
+      }
+    ]
+  },
+  {
+    "date": "31 Ottobre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "1 Novembre 2026",
+    "content": [
+      {
+        "description": "<b>Solennità di tutti i Santi</b>"
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
+  },
+  {
+    "date": "6 Novembre 2026",
+    "content": [
+      {
+        "time": "19:30",
+        "description": "Come ogni primo venerdì del mese, oggi si tiene un'ora di adorazione animata aperta a tutti, nella cappella di Sant'Antonio."
+      }
+    ]
+  },
+  {
+    "date": "7 Novembre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "8 Novembre 2026",
+    "content": [
+      {
+        "time": "10:00",
+        "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      },
+      {
+        "time": "15:00",
+        "description": "Incontro del <a href = \"https://mcivienna.org/#!/blog/2026/09/08/corso_prematrimoniale_2026_2027\">corso prematrimoniale</a>."
+      }
+    ]
+  },
+  {
+    "date": "14 Novembre 2026",
+    "content": [
+      {
+        "time": "09:30",
+        "description": "Incontro del <a href = \"https://mcivienna.org/#!/blog/2026/09/08/corso_prematrimoniale_2026_2027\">corso prematrimoniale</a>."
+      },
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "15 Novembre 2026",
+    "content": [
+      {
+        "time": "10:00",
+        "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
   }
 ]
