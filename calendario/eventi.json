@@ -1,49 +1,5 @@
 [
   {
-    "date": "18 Novembre 2026",
-    "content": [
-      {
-        "time": "19:15",
-        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per giovani e giovani adulti (fascia di età 25-40 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-11-18/\">testo qui</a>). Entrata da Alser Straße 17."
-      }
-    ]
-  },
-  {
-    "date": "19 Novembre 2026",
-    "content": [
-      {
-        "time": "19:15",
-        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per il gruppo uomini (fascia di età 40-60 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-11-19/\">testo qui</a>). Entrata da Alser Straße 17."
-      }
-    ]
-  },
-
-  {
-    "date": "21 Novembre 2026",
-    "content": [
-      {
-        "time": "17:00 (*)",
-        "description": "Messa prefestiva."
-      },
-      {
-        "type": "comment",
-        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
-      }
-    ]
-  },
-  {
-    "date": "22 Novembre 2026",
-    "content": [
-      {
-        "description": "<b>Celebrazione di Nostro Signore Gesù Cristo Re dell'Universo</b>"
-      },
-      {
-        "time": "11:30",
-        "description": "S. Messa."
-      }
-    ]
-  },
-  {
     "date": "28 Novembre 2026",
     "content": [
       {
