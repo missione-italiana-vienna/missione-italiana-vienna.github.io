@@ -19,8 +19,14 @@
   },
   {
     "text": "10 gennaio: Battesimo di alcuni bimbi della nostra comunità durante la S. Messa (contattate p. Thomas per i dettagli)",
-    "link": "https://mcivienna.org/#!/attivita/",
+    "link": "https://mcivienna.org/#!/contatti/",
     "first_date_to_show": "2026-11-16",
     "last_date_to_show": "2026-12-15"
+  },
+  {
+    "text": "Messaggio per l'inizio dell'Avvento",
+    "link": "https://mcivienna.org/#!/blog/2026/11/28/messaggio_per_avvento",
+    "first_date_to_show": "2026-11-28",
+    "last_date_to_show": "2026-12-24"
   }
 ]
