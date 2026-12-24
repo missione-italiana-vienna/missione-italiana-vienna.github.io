@@ -1825,5 +1825,102 @@
         "description": "S. Messa."
       }
     ]
+  },
+  {
+    "date": "8 Dicembre 2026",
+    "content": [
+      {
+        "description": "<b>Celebrazione dell'Immacolata Concezione della Beata Vergine Maria</b>. A seguire: <a href = \"https://mcivienna.org/#!/blog/2026/12/06/cinque_canti_per_maria\">5 canti per Maria</a>."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
+  },
+  {
+    "date": "12 Dicembre 2026",
+    "content": [
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "13 Dicembre 2026",
+    "content": [
+      {
+        "description": "<b>Terza Domenica di Avvento</b>"
+      },
+      {
+        "time": "10:00",
+        "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa - <b>a seguire: Agape nel salone parrocchiale</b>."
+      },
+      {
+        "time": "15:00",
+        "description": "Incontro del <a href = \"https://mcivienna.org/#!/blog/2026/09/08/corso_prematrimoniale_2026_2027\">corso prematrimoniale</a>."
+      }
+    ]
+  },
+  {
+    "date": "16 Dicembre 2026",
+    "content": [
+      {
+        "time": "19:15",
+        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per giovani e giovani adulti (fascia di età 25-40 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-12-16/\">testo qui</a>). Entrata da Alser Straße 17."
+      }
+    ]
+  },
+  {
+    "date": "17 Dicembre 2026",
+    "content": [
+      {
+        "time": "19:15",
+        "description": "<a href = \"https://mcivienna.org/#!/attivita/\">Lectio Divina</a> per il gruppo uomini (fascia di età 40-60 anni - <a href = \"https://mcivienna.org/#!/attivita/lectio_divina/2026-12-17/\">testo qui</a>). Entrata da Alser Straße 17."
+      }
+    ]
+  },
+
+  {
+    "date": "19 Dicembre 2026",
+    "content": [
+      {
+        "time": "09:30",
+        "description": "Incontro del <a href = \"https://mcivienna.org/#!/blog/2026/09/08/corso_prematrimoniale_2026_2027\">corso prematrimoniale</a>."
+      },
+      {
+        "time": "17:00 (*)",
+        "description": "Messa prefestiva."
+      },
+      {
+        "type": "comment",
+        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+      }
+    ]
+  },
+  {
+    "date": "20 Dicembre 2026",
+    "content": [
+      {
+        "description": "<b>Quarta Domenica di Avvento</b>"
+      },
+      {
+        "time": "10:00",
+        "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
+      },
+      {
+        "time": "11:30",
+        "description": "S. Messa."
+      }
+    ]
   }
 ]
