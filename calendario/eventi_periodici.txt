@@ -1,6 +1,6 @@
 Eventi periodi:
 
-- primo venerdì del mese: Adorazione animata
+- primo venerdì del mese: Adorazione animata (eccetto luglio ed agosto)
 - ogni sabato (Messa prefestiva)
 - ogni domenica (S. Messa), 
 
@@ -23,15 +23,26 @@ Aggiungere inoltre:
 - adorazione animata ogni primo venerdì del mese (eccetto luglio ed agosto)
 - notifica che non ci sono adorazioni animate a Luglio e ad Agosto nelle rispettive date (primo venerdì di Luglio e di Agosto)
 
-ANCORA DA AGGIUNGERE PER 2026 ? Celebrazioni in Duomo per la Messa dei popoli - di norma a Settembre
+ANCORA DA AGGIUNGERE PER 2027:
+-- Celebrazioni in Duomo per la Messa dei popoli - di norma a Settembre
+-- dettagli per la Lunga notte delle Chiese - 
+-- Capire se si tiene comunque l'adorazione in chiesa oppure no il giorno della Lunga notte delle chiese
+
+ANCORA DA AGGIUNGERE PER 2028:
+-- Celebrazioni in Duomo per la Messa dei popoli - di norma a Settembre
+-- data + dettagli per la Lunga notte delle Chiese - 
+-- se si sovrappone al primo venerdì del emese: Capire se si tiene comunque l'adorazione in chiesa oppure no il giorno della Lunga notte delle chiese
+-- maratona di Vienna
+
+
 
 ----
 
-Tutti i prossimi: aggiunti per 2027 tranne quelli segnati come non ancora aggiunti
+Tutti i prossimi: aggiunti per 2028 tranne quelli segnati come non ancora aggiunti
 
 1 Gennaio: Solennità di Maria Santissima Madre di Dio
 6 Gennaio: Epifania del Signore
-? Battesimo del Signore (domenica successiva all'epifania)
+? Battesimo del Signore (prima domenica successiva all'epifania)
 ? Mercoledì delle ceneri 
 ? Prima Domenica di Quaresima
 ? Seconda Domenica di Quaresima
@@ -39,8 +50,7 @@ Tutti i prossimi: aggiunti per 2027 tranne quelli segnati come non ancora aggiun
 ? Quarta Domenica di Quaresima
 ? Quinta Domenica di Quaresima
 
-ANCORA DA AGGIUNGERE PER 2027 ? Maratona di Vienna - di norma in Aprile, si sovrappone di norma ad una domenica, molti mezzi pubblici sono bloccati o deviati, è importante avere questa informazione sul sito
-
+? Maratona di Vienna (di norma ad Aprile): aggiungere un blocco in rosso con descrizione: "Oggi si tiene la maratona di Vienna: molte strade saranno chiuse al traffico e molti mezzi pubblici subiranno deviazioni di percorso.",
 ? Domenica delle palme
 ? Giovedì Santo
 ? Venerdì Santo
@@ -53,18 +63,15 @@ ANCORA DA AGGIUNGERE PER 2027 ? Maratona di Vienna - di norma in Aprile, si sovr
 ? Quinta Domenica del tempo di Pasqua
 ? Sesta Domenica del tempo di Pasqua
 ? Ascensione (Christi Himmelfahrt) - giovedì dopo la Sesta Domenica del tempo di Pasqua
-Settima Domenica del tempo di Pasqua
+? Settima Domenica del tempo di Pasqua
 ? Domenica di Pentecoste (domenica dopo la settima domenica di Pasqua)
 ? Lunedì di Pentecoste - a seguire, di norma festa della Missione Cattolica Italiana
-
-ANCORA DA AGGIUNGERE PER 2027 ? Lunga notte delle Chiese - di norma in Maggio
+? Lunga notte delle chiese
 
 ? Solennità della Santissima Trinità (a cui è dedicata la chiesa di Alser Straße) - di norma festa della comunità di Alser Straße - orario della S. Messa spesso diverso
 ? Vigilia del Corpus Domini (Fronleichnam) - Attenzione: oggi non si celebra la Messa prefestiva in italiano!
 ? Corpus Domini (Fronleichnam) - celebrazioni comunitarie con le parrocchie vicino ad Alser Straße
 15 Agosto: Assunzione della Beata Vergine Maria - di norma senza S. Messa prefestiva
-
-ANCORA DA AGGIUNGERE PER 2027 ? Celebrazioni in Duomo per la Messa dei popoli - di norma a Settembre
 
 1 Novembre: Solennità di tutti i Santi - di norma senza S. Messa prefestiva
 2 Novembre: Commemorazione di tutti i fedeli defunti - SOLO SE SABATO (Messa prefestiva) o DOMENICA (S. Messa festiva)
@@ -74,9 +81,9 @@ ANCORA DA AGGIUNGERE PER 2027 ? Celebrazioni in Duomo per la Messa dei popoli - 
 8 Dicembre: Celebrazione dell'Immacolata Concezione della Beata Vergine Maria - potenzialmente si sovrappone ad una domenica di Avvento - ha la precedenza la festa dell'Immacolata
 ? Terza Domenica di Avvento
 ? Quarta Domenica di Avvento
-24 Dicembre: Vigilia di Natale
+24 Dicembre: Vigilia di Natale (Messa dei pastori alla sera
 25 Dicembre: Natale del Signore
 26 Dicembre: Celebrazione di S. Stefano primo martire
-? Sacra Famiglia di Gesù, Maria e Giuseppe - potenzialmente si sovrappone al 26 Dicembre - ha la precedenza la Sacra Famiglia
+? Sacra Famiglia di Gesù, Maria e Giuseppe - potenzialmente si sovrappone al 26 Dicembre - ha sempre la precedenza la Sacra Famiglia
 31 Dicembre: di norma S. Messa con Te Deum - orario: di norma 18:30
 

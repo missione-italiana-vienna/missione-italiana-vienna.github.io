@@ -225,18 +225,6 @@
     ]
   },
   {
-    "date": "10 Febbraio 2027",
-    "content": [
-      {
-        "description": "<b>Mercoledì delle ceneri</b>"
-      },
-      {
-        "time": "19:30",
-        "description": "ORARIO DA CONFERMARE - S. Messa con <b>celebrazione del rito delle ceneri</b>."
-      }
-    ]
-  },
-  {
     "date": "5 Febbraio 2027",
     "content": [
       {
@@ -264,6 +252,18 @@
       {
         "time": "11:30",
         "description": "S. Messa."
+      }
+    ]
+  },
+  {
+    "date": "10 Febbraio 2027",
+    "content": [
+      {
+        "description": "<b>Mercoledì delle ceneri</b>"
+      },
+      {
+        "time": "19:30",
+        "description": "ORARIO DA CONFERMARE - S. Messa con <b>celebrazione del rito delle ceneri</b>."
       }
     ]
   },
@@ -662,6 +662,10 @@
         "description": "<b>Quarta Domenica del tempo di Pasqua</b>"
       },
       {
+        "description": "Oggi si tiene la maratona di Vienna: molte strade saranno chiuse al traffico e molti mezzi pubblici subiranno deviazioni di percorso.",
+        "style": "color: red;"
+      },
+      {
         "time": "10:00",
         "description": "Incontro di catechismo <b>per tutti i gruppi del catechismo</b>. Ritrovo nel chiostro del convento (entrata dal civico di Alser Straße 17)."
       },
@@ -897,6 +901,9 @@
     "date": "4 Giugno 2027",
     "content": [
       {
+        "description": "<b>Lunga notte delle chiese (<a target = _blank rel = \"noopener\" href = \"https://www.langenachtderkirchen.at/\">Lange Nacht der Kirchen</a>)</b>."
+      },
+      {
         "time": "19:30",
         "description": "Come ogni primo venerdì del mese, oggi si tiene un'ora di adorazione animata aperta a tutti, nella cappella di Sant'Antonio."
       }
@@ -1012,6 +1019,14 @@
     ]
   },
   {
+    "date": "2 Luglio 2027",
+    "content": [
+      {
+        "description": "Attenzione: a Luglio ed Agosto non si tiene nessuna adorazione animata (normalmente il primo venerdì del mese)."
+      }
+    ]
+  },
+  {
     "date": "3 Luglio 2027",
     "content": [
       {
@@ -1122,15 +1137,10 @@
     ]
   },
   {
-    "date": "7 Agosto 2027",
+    "date": "6 Agosto 2027",
     "content": [
       {
-        "time": "17:00 (*)",
-        "description": "Messa prefestiva."
-      },
-      {
-        "type": "comment",
-        "description": "(*) = nella cappella di Sant'Antonio, entrata dalla scalinata di Alser Straße 17 (a sinistra della Chiesa). Se avete bisogno di assistenza con passeggini o sedie a rotelle, contattate per favore in anticipo padre Thomas."
+        "description": "Attenzione: a Luglio ed Agosto non si tiene nessuna adorazione animata (normalmente il primo venerdì del mese)."
       }
     ]
   },
