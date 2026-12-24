@@ -87,3 +87,6 @@ Tutti i prossimi: aggiunti per 2028 tranne quelli segnati come non ancora aggiun
 ? Sacra Famiglia di Gesù, Maria e Giuseppe - potenzialmente si sovrappone al 26 Dicembre - ha sempre la precedenza la Sacra Famiglia
 31 Dicembre: di norma S. Messa con Te Deum - orario: di norma 18:30
 
+Per testare tutte le nuove date aggiunte, se vanno oltre la data odierna+1 anno, si deve usare questa pagina
+
+https://mcivienna.org/#!/calendario/?show_all_dates=yes
