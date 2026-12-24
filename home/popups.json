@@ -24,21 +24,9 @@
     "last_date_to_show": "2026-12-15"
   },
   {
-    "text": "Messaggio per l'inizio dell'Avvento",
-    "link": "https://mcivienna.org/#!/blog/2026/11/28/messaggio_per_avvento",
-    "first_date_to_show": "2026-11-28",
-    "last_date_to_show": "2026-12-24"
-  },
-  {
-    "text": "Prossima agape: Domenica 13 dicembre",
-    "link": "https://mcivienna.org/#!/calendario/",
-    "first_date_to_show": "2026-12-06",
-    "last_date_to_show": "2026-12-13"
-  },
-  {
-    "text": "Martedì 8 dicembre: 5 canti per Maria",
-    "link": "https://mcivienna.org/#!/blog/2026/12/06/cinque_canti_per_maria",
-    "first_date_to_show": "2026-12-06",
-    "last_date_to_show": "2026-12-08"
+    "text": "Messaggio per Natale",
+    "link": "https://mcivienna.org/#!/blog/2026/12/24/messaggio_per_natale/",
+    "first_date_to_show": "2026-12-24",
+    "last_date_to_show": "2027-01-06"
   }
 ]
